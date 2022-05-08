@@ -29,7 +29,7 @@ if __name__ == "__main__":
     print(r.get_status(d, 5))
 ```
 
-Alla versione `0.2.1` il risultato del programma in esempio eseguito con le credenziali dell'utenza di esempio è stato il seguente.
+Alla versione `0.2.1` il risultato del programma in esempio eseguito con le credenziali dell'utenza di esempio è il seguente.
 
 ```
 DevTools listening on ws://127.0.0.1:63746/devtools/browser/25500ad4-68de-4f15-b52a-08068382f340
